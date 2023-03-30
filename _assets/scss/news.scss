@@ -1,0 +1,70 @@
+@import "_mq";
+
+header{
+	&.news_header{
+		position: relative;
+		.inner{
+			.logo{
+				@include sp{
+					left:0;
+				}
+			}
+		}
+	}
+}
+
+
+#news_detail{
+	.container{
+		@include pc{
+			min-width: inherit;
+			overflow:hidden;
+		}
+		.inner{
+			@include sp{
+				width: auto;
+				margin:0 get_vw(50);
+			}
+			@include pc{
+				box-sizing: border-box;
+				width: auto;
+				margin: 0 50px;
+				padding:0 0 50px 0;
+			}
+			h2{
+				@include pc{
+					font-size: 18px;
+					margin: 50px 0 8px 0;
+				}
+			}
+			#up_ymd{
+				@include pc{
+					font-size: 14px;
+				}
+			}
+			#detail{
+				@include pc{
+					margin: 30px 0 100px 0;
+				}
+			}
+			.btn{
+				color:#000;
+				@include pc{
+					margin:50px auto 0 auto;
+					width: 300px;
+				}
+				&:hover{
+					&.border{
+						background-color: #000;
+						border:1px solid #fff;
+						color: #fff;
+					}
+					&:after{
+						border-top: 1px solid #fff;
+						border-right: 1px solid #fff;
+					}
+				}
+			}
+		}
+	}
+}

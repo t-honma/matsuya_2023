@@ -1,0 +1,366 @@
+#facilities{
+	.container{
+		#mainvisual{
+			@include sp{
+				margin-bottom: get_vw(60);
+			}
+			@include pc{
+				margin-bottom: 180px;
+			}
+		}
+		#contents{
+			section{
+				&.lounge{
+					background: rgb(4,31,23);
+					background: linear-gradient(180deg, rgba(4,31,23,1) 0%, rgba(57,85,77,1) 100%);
+					@include sp{
+						margin-bottom: get_vw(90);
+					}
+					@include pc{
+						margin-bottom: 90px;
+					}
+					.inner{
+						@include sp{
+							padding: get_vw(50) 0 get_vw(60) 0;
+						}
+						@include pc{
+							padding: 50px 0;
+						}
+						color:#fff;
+						h2{
+							text-align: center;
+							@include sp{
+								font-size: get_vw(30);
+								margin-bottom: 1em;
+							}
+							@include pc{
+								font-size: 26px;
+								margin-bottom: 1em;
+							}
+						}
+						figure{
+							@include sp{
+								height:get_vw(350);
+								margin-bottom: get_vw(30);
+
+							}
+							@include pc{
+								width: 1000px;
+								height: 400px;
+								margin:0 auto 40px auto;
+							}
+							img{
+								@include sp{
+									object-fit: cover;
+									width:100%;
+									height: get_vw(350);
+								}
+							}
+						}
+						p{
+							@include sp{
+								font-size: get_vw(24);
+								line-height: 2;
+								margin: 0 get_vw(50);
+							}
+							@include pc{
+								text-align: center;
+								line-height:1.7;
+							}
+						}
+						// .slider-cocktails{
+						// 	@include sp{
+						// 		margin: get_vw(40) 0 get_vw(45) 0;
+						// 	}
+						// 	@include pc{
+						// 		margin:35px 0;
+						// 	}
+						// }
+						.cocktails{
+							@include sp{
+								display:flex;
+								justify-content: space-between;
+								margin-top: get_vw(50);
+							}
+							@include pc{
+								display:flex;
+								justify-content: space-between;
+								width: 800px;
+								margin:50px auto;
+							}
+							figure{
+								@include sp{
+									width: get_vw(250);
+									height: get_vw(250);
+								}
+								@include pc{
+									width: 220px;
+									height: 220px;
+									margin: 0;
+									padding:0 ;
+								}
+								img{
+									width: 100%;
+									height: auto;
+								}
+							}
+						}
+						.btn{
+							border-color: #fff;
+							color: #fff;
+							@include sp{
+								width: auto;
+								margin-left: get_vw(50);
+								margin-right: get_vw(50);
+							}
+							@include pc{
+								margin-left: auto;
+								margin-right: auto;
+								width: 440px;
+							}
+							&.arrow{
+								&:after{
+									border-color: #fff;
+								}
+							}
+
+						}
+					}
+				}
+
+				&.facilities_detail{
+					@include pc{
+						margin-bottom: 50px;
+					}
+					.inner{
+						@include sp{
+							margin:0 get_vw(50);
+							width: auto
+						}
+						.facilities_detail_wrap{
+							@include sp{
+								margin:0 0 get_vw(70) 0;
+								width: auto
+							}
+							@include pc{
+								margin: 0 auto 60px auto;
+								width: 1200px;
+								min-height: 450px;
+							}
+							figure{
+								@include pc{
+									width: 760px;
+									height: 450px;
+									overflow:hidden;
+
+								}
+								@include pc_max{
+									position: absolute;
+									width: 60%;
+								}
+							}
+							.text_wrap{
+								@include pc{
+									padding: 30px 0 ;
+									width: 320px;
+								}
+								h2{
+									@include sp{
+										font-size:5vw;
+										font-weight: 700;
+										margin:0.8em 0;
+									}
+									@include pc{
+										font-size: 24px;
+										line-height:1;
+										margin-bottom: 1em;
+									}
+									&.line-2{
+										line-height: 1.5;
+									}
+								}
+								p{
+									@include sp{
+										font-size:get_vw(24);
+										line-height: 1.6;
+									}
+									@include pc{
+										font-size: 14px;
+										line-height: 2;
+									}
+								}
+								.btn{
+									@include sp{
+										margin-top: 3.5vw;
+
+									}
+									@include pc{
+										margin-top: 20px;
+										width:100%;
+									}
+								}
+							}
+							&:nth-child(odd){
+								figure{
+									@include pc{
+										float:right;
+									}
+									@include pc_max{
+										right:0;
+									}
+								}
+								.text_wrap{
+									@include pc{
+										margin-left:70px;
+									}
+								}
+							}
+							&:nth-child(even){
+								figure{
+									@include pc{
+										float: left;
+									}
+									@include pc_max{
+										left:0;
+									}
+								}
+								.text_wrap{
+									@include pc{
+										float: right;
+										margin-right: 70px;
+									}
+								}
+
+							}
+						}
+						.btn{
+							@include pc{
+								margin-left: auto;
+								margin-right: auto;
+								width: 440px;
+							}
+						}
+					}
+				}
+				&.others{
+					@include sp{
+						margin-bottom: get_vw(100);
+					}
+					@include pc{
+						margin-bottom: 100px;
+					}
+					h2{
+						@include sp{
+							font-size: 4vw;
+							text-align: center;
+							margin-bottom: 1.5em;
+						}
+						@include pc{
+							font-size: 20px;
+							margin-bottom: 1.5em;
+							text-align: center;
+						}
+					}
+					.inner{
+						@include sp{
+							margin: 0 get_vw(50);
+						}
+						@include pc{
+							width: 660px;
+						}
+						table{
+							border-top: 1px solid #000;
+							@include sp{
+								font-size: 3.2vw;
+							}
+							@include pc{
+								width: 100%;
+							}
+							th{
+								padding:1em;
+								text-align: left;
+								border-bottom:1px solid #000;
+							}
+							td{
+								padding:1em;
+								text-align: right;
+								border-bottom:1px solid #000;
+							}
+						}
+					}
+				}
+				&.facility_list{
+					h2{
+						@include sp{
+							font-size: 4vw;
+							text-align: center;
+							margin-bottom: 1.5em;
+						}
+						@include pc{
+							font-size: 20px;
+							margin-bottom: 1.5em;
+							text-align: center;
+						}
+					}
+
+					.map{
+						display:block;
+						height: auto;
+						@include sp{
+							margin: 0 auto get_vw(50) auto;
+							width: 90%;
+						}
+						@include pc{
+							margin: 0 auto 50px auto;
+							width: 950px;
+							height: auto;
+						}
+					}
+					.inner{
+						@include sp{
+							margin: 0 get_vw(50);
+						}
+						@include pc{
+							width: 660px;
+						}
+						dl{
+							@include pc{
+								border-bottom: 1px solid #000;
+								margin:0 auto;
+								width: 100%;
+							}
+							dt{
+								line-height:1.5;
+								@include sp{
+									font-size: 110%;
+									font-weight:500;
+									margin-bottom: 0.5em;
+									padding: 1em 0.5em 0 0.5em;
+								}
+								@include pc{
+									border-top: 1px solid #000;
+									float:left;
+									width: 200px;
+									text-align: center;
+									padding:1em 0;
+								}
+							}
+							dd{
+								line-height:1.5;
+								@include sp{
+									border-bottom: 1px solid #000;
+									padding: 0 0.5em 1em 0.5em;
+								}
+								@include pc{
+									border-top: 1px solid #000;
+									margin-left: 200px;
+									padding:1em;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}

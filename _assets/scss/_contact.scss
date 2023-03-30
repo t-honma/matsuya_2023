@@ -1,0 +1,174 @@
+#contact{
+	.container{
+		#mainvisual{
+			@include sp{
+				margin-bottom: 10vw;
+			}
+			@include pc{
+				margin-bottom: 80px;
+			}
+			figure{
+				overflow: hidden;
+				img{
+					@include pc{
+						height: auto;
+						position: relative;
+						top: -270px;
+					}
+				}
+			}
+		}
+		#contents{
+			section{
+				@include sp{
+					margin: 0 get_vw(50);
+				}
+				dl.contact_form{
+					@include sp{
+						width:auto;
+					}
+					@include pc{
+						width:700px;
+						margin: 0 auto;
+					}
+					dt{
+						@include sp{
+							font-size: 3.2vw;
+							margin-bottom: 2vw;
+						}
+						@include pc{
+							float: left;
+							font-size: 15px;
+							width: 250px;
+							padding-top: 7px;
+							/*margin:5px 0;
+							padding:5px 0;*/
+						}
+						.required{
+							color: #ff0000;
+							font-size: 80%;
+						}
+					}
+					dd{
+						@include sp{
+							margin-bottom: 5vw;
+						}
+						@include pc{
+							margin:0 0 25px 250px;
+						}
+						input[type="text"],
+						input[type="email"]{
+							box-sizing: border-box;
+							border:1px solid #000;
+							width:100%;
+							@include sp{
+								font-size: 3.2vw;
+								padding:get_vw(10);
+							}
+							@include pc{
+								font-size: 15px;
+								padding:10px;
+							}
+						}
+						textarea{
+							box-sizing: border-box;
+							border:1px solid #000;
+							width:100%;
+							@include sp{
+								font-size: 3.2vw;
+								padding:get_vw(10);
+								height: 8em;
+							}
+							@include pc{
+								font-size: 15px;
+								padding:10px;
+								height: 10em !important;
+								width: 100% !important;
+							}
+						}
+
+						dl.child{
+							dt{
+								@include pc{
+									display:block;
+									float:none;
+									width: auto;
+									margin-bottom: 10px;
+								}
+							}
+							dd{
+								@include pc{
+									display:block;
+									margin:0;
+								}
+								input{
+									@include pc{
+										
+									}
+								}
+							}
+						}
+					}
+				}
+				.btn_wrap{
+					button{
+						background-color: #000;
+						border:1px solid #000;
+						color: #fff;
+						display:block;
+						line-height: 1;
+						text-align: center;
+						position:relative;
+						transition: 0.5s;
+						@include sp{
+							font-size: get_vw(28);
+							padding:get_vw(24) 0;
+							width: 100%;
+						}
+						@include pc{
+							margin:0 auto;
+							padding:15px 0;
+							width: 400px;
+						}
+						&:after{
+							width: 4px;
+							height: 4px;
+							border-top: 1px solid #fff;
+							border-right: 1px solid #fff;
+							-webkit-transform: rotate(45deg);
+							transform: rotate(45deg);
+						}
+
+						&:hover{
+							background-color: #fff;
+							color: #000;
+							cursor:pointer;
+							&.border{
+								background-color: #000;
+								border:1px solid #fff;
+								color: #fff;
+							}
+							&:after{
+								border-top: 1px solid #fff;
+								border-right: 1px solid #fff;
+							}
+						}
+					}
+				}
+				&.thanks{
+					p{
+						margin-bottom: 1em;
+						text-align:center;
+
+					}
+					.btn{
+						@include pc{
+							margin:0 auto;
+							width: 400px;
+						}
+					}
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,600 @@
+@import url("https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&display=swap");
+@media (max-width: 768px) {
+  .disp_pc {
+    display: none;
+  }
+}
+@media (min-width: 769px) {
+  .disp_pc {
+    display: block;
+  }
+}
+
+@media (max-width: 768px) {
+  .disp_sp {
+    display: block;
+  }
+}
+@media (min-width: 769px) {
+  .disp_sp {
+    display: none;
+  }
+}
+
+#loader {
+  background-color: #fff;
+  width: 100%;
+  height: 100%;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+}
+
+html, body {
+  background-color: #fff;
+  font-family: "Shippori Mincho", serif;
+}
+@media (max-width: 768px) {
+  html, body {
+    font-size: 3.7333333333vw;
+    letter-spacing: 0.05em;
+  }
+}
+@media (min-width: 769px) {
+  html, body {
+    font-size: 16px;
+    letter-spacing: 0.05em;
+  }
+}
+html .container, body .container {
+  width: 100%;
+  overflow-x: hidden;
+}
+@media (min-width: 769px) {
+  html .container, body .container {
+    min-width: 1000px;
+  }
+}
+html .container .inner, body .container .inner {
+  position: relative;
+}
+html .container p, body .container p {
+  letter-spacing: 0.05em;
+  line-height: 2;
+}
+@media (max-width: 768px) {
+  html .container p, body .container p {
+    font-size: 3.7333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  html .container p, body .container p {
+    font-size: 14px;
+  }
+}
+html .container p.small, body .container p.small {
+  font-size: 80%;
+}
+html .container a, body .container a {
+  color: #184b3d;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+.btn {
+  display: block;
+  line-height: 1;
+  text-align: center;
+  position: relative;
+  -webkit-transition: 0.5s;
+  transition: 0.5s;
+}
+@media (max-width: 768px) {
+  .btn {
+    font-size: 3.7333333333vw;
+  }
+}
+.btn.border {
+  border: 1px solid #000;
+  color: #000;
+}
+@media (max-width: 768px) {
+  .btn.border {
+    padding: 3.2vw 0;
+  }
+}
+@media (min-width: 769px) {
+  .btn.border {
+    padding: 15px 0;
+  }
+}
+.btn:hover.border {
+  background-color: #000;
+  border: 1px solid #fff;
+  color: #fff;
+}
+.btn:hover:after {
+  border-top: 1px solid #fff;
+  border-right: 1px solid #fff;
+}
+
+.arrow {
+  position: relative;
+  color: #000;
+  vertical-align: middle;
+  text-decoration: none;
+  font-size: 15px;
+}
+
+.arrow::after {
+  position: absolute;
+  margin: auto;
+  content: "";
+  vertical-align: middle;
+  border-top: 1px solid #000;
+  border-right: 1px solid #000;
+  -webkit-transform: rotate(45deg);
+  transform: rotate(45deg);
+}
+@media (max-width: 768px) {
+  .arrow::after {
+    width: 2vw;
+    height: 2vw;
+    top: 0;
+    bottom: 0;
+    right: 2.6666666667vw;
+  }
+}
+@media (min-width: 769px) {
+  .arrow::after {
+    width: 8px;
+    height: 8px;
+    top: 0;
+    bottom: 0;
+    right: 30px;
+  }
+}
+
+@media (min-width: 769px) {
+  .tate {
+    -ms-writing-mode: tb-rl;
+    -webkit-writing-mode: vertical-rl;
+            writing-mode: vertical-rl;
+  }
+}
+
+.red {
+  color: #ff0000;
+}
+
+.small {
+  font-size: 80%;
+}
+
+header {
+  background-color: #fff;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  z-index: 500;
+}
+header .inner {
+  position: relative;
+}
+@media (max-width: 768px) {
+  header .inner {
+    margin: 0 auto;
+    height: 16vw;
+  }
+}
+@media (min-width: 769px) {
+  header .inner {
+    width: 1000px;
+    height: 100px;
+    margin: 0 auto;
+  }
+}
+header .inner .logo {
+  display: block;
+  position: absolute;
+}
+@media (max-width: 768px) {
+  header .inner .logo {
+    width: 27.2vw;
+    top: 4vw;
+    left: 5.3333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  header .inner .logo {
+    width: 161px;
+    height: 45px;
+    top: 29px;
+    left: 0;
+  }
+}
+@media (max-width: 768px) {
+  header .inner .sp_menu {
+    position: absolute;
+    width: 8.5333333333vw;
+    height: 8vw;
+    right: 5.3333333333vw;
+    top: 4vw;
+    text-indent: -9999px;
+    background-image: url(/_assets/images/common/header_btn_menu_d.png);
+    background-size: cover;
+  }
+}
+@media (max-width: 768px) {
+  header .inner nav {
+    width: 100%;
+    height: calc(100vh - 16vw);
+    background-color: #fff;
+    position: fixed;
+    top: 16vw;
+    -webkit-transition: 0.5s;
+    transition: 0.5s;
+    opacity: 0;
+    pointer-events: none;
+  }
+}
+@media (min-width: 769px) {
+  header .inner nav {
+    position: absolute;
+    top: 48px;
+    left: 360px;
+  }
+}
+header .inner nav.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+@media (max-width: 768px) {
+  header .inner nav .gnavi {
+    padding-top: 5vw;
+  }
+}
+@media (max-width: 768px) {
+  header .inner nav .gnavi li {
+    text-align: center;
+  }
+}
+@media (min-width: 769px) {
+  header .inner nav .gnavi li {
+    display: inline-block;
+    margin-right: 39px;
+  }
+}
+header .inner nav .gnavi li a {
+  color: #000;
+  display: block;
+  line-height: 1;
+}
+@media (max-width: 768px) {
+  header .inner nav .gnavi li a {
+    font-size: 4vw;
+    padding: 5vw 0;
+  }
+}
+@media (min-width: 769px) {
+  header .inner nav .gnavi li a {
+    font-size: 14px;
+  }
+}
+@media (min-width: 769px) {
+  header .inner nav .gnavi li a:hover {
+    opacity: 0.7;
+  }
+}
+header .inner .reservation {
+  border: 1px solid #000;
+  color: #000;
+  display: block;
+  line-height: 1;
+  text-align: center;
+  position: relative;
+}
+@media (max-width: 768px) {
+  header .inner .reservation {
+    font-size: 3vw;
+    width: 24vw;
+    padding: 2.2vw 0;
+    position: absolute;
+    right: 19vw;
+    top: 4vw;
+  }
+}
+@media (min-width: 769px) {
+  header .inner .reservation {
+    -webkit-transition: 0.4s;
+    transition: 0.4s;
+    font-size: 14px;
+    padding: 5px 0 7px 0;
+    width: 90px;
+    position: absolute;
+    right: 0;
+    top: 43px;
+  }
+}
+header .inner .reservation:after {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  margin: auto;
+  content: "";
+  vertical-align: middle;
+  border-top: 1px solid #000;
+  border-right: 1px solid #000;
+  -webkit-transform: rotate(45deg);
+  transform: rotate(45deg);
+  -webkit-transition: 0.4s;
+  transition: 0.4s;
+}
+@media (max-width: 768px) {
+  header .inner .reservation:after {
+    right: 2vw;
+    width: 2vw;
+    height: 2vw;
+  }
+}
+@media (min-width: 769px) {
+  header .inner .reservation:after {
+    right: 8px;
+    width: 6px;
+    height: 6px;
+  }
+}
+header .inner .reservation:hover {
+  background-color: #184b3d;
+  border: 1px solid #184b3d;
+  color: #fff;
+}
+header .inner .reservation:hover:after {
+  border-top: 1px solid #fff;
+  border-right: 1px solid #fff;
+}
+
+footer {
+  background-color: #184b3d;
+}
+@media (max-width: 768px) {
+  footer {
+    margin-top: 30vw;
+  }
+}
+@media (min-width: 769px) {
+  footer {
+    margin-top: 150px;
+    padding: 60px 0 80px 0;
+  }
+}
+footer .inner {
+  color: #fff;
+  position: relative;
+}
+@media (max-width: 768px) {
+  footer .inner {
+    padding: 8vw 0 13.3333333333vw 0;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner {
+    width: 1000px;
+    margin: 0 auto;
+  }
+}
+footer .inner a {
+  color: #fff;
+}
+@media (min-width: 769px) {
+  footer .inner .logo_wrap {
+    float: left;
+  }
+}
+footer .inner .logo_wrap .logo {
+  display: block;
+}
+@media (max-width: 768px) {
+  footer .inner .logo_wrap .logo {
+    margin: 0 auto 2vw auto;
+    width: 32vw;
+    height: 8.9333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .logo_wrap .logo {
+    margin-bottom: 20px;
+  }
+}
+@media (max-width: 768px) {
+  footer .inner .logo_wrap .logo img {
+    width: 100%;
+    height: auto;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .logo_wrap .logo img {
+    width: 160px;
+    height: auto;
+  }
+}
+@media (max-width: 768px) {
+  footer .inner .logo_wrap .address {
+    text-align: center;
+    margin-bottom: 9.3333333333vw;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .logo_wrap .address {
+    font-size: 14px;
+    line-height: 1.8;
+  }
+}
+@media (max-width: 768px) {
+  footer .inner .logo_wrap .address span {
+    display: inline-block;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner ul.pagelink {
+    font-size: 14px;
+    position: absolute;
+    top: 0;
+    left: 280px;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner ul.pagelink li {
+    margin-bottom: 1.5em;
+  }
+}
+footer .inner ul.pagelink li a {
+  color: #fff;
+}
+footer .inner ul.pagelink li a:before {
+  content: "-";
+  display: inline-block;
+  margin-right: 0.5em;
+}
+@media (min-width: 769px) {
+  footer .inner ul.pagelink li a:hover {
+    opacity: 0.7;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap {
+    float: right;
+    width: 320px;
+    top: 0;
+    right: 0;
+  }
+}
+footer .inner .reservation_wrap .title {
+  border-bottom: 1px solid #fff;
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .title {
+    font-size: 14px;
+    margin-bottom: 10px;
+    padding: 0 0 5px 5px;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner {
+    margin-bottom: 30px;
+  }
+}
+footer .inner .reservation_wrap .reservation_wrap_inner a {
+  color: #fff;
+  display: block;
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner a {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+}
+footer .inner .reservation_wrap .reservation_wrap_inner a span {
+  display: inline-block;
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner a span {
+    font-size: 11px;
+    width: 60px;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner a:hover {
+    opacity: 0.7;
+  }
+}
+footer .inner .reservation_wrap .reservation_wrap_inner a.reservation {
+  background-color: #13926b;
+  position: relative;
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner a.reservation {
+    font-size: 18px;
+    margin-bottom: 0;
+    padding: 15px 30px;
+  }
+}
+footer .inner .reservation_wrap .reservation_wrap_inner a.reservation span {
+  width: inherit;
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner a.reservation span {
+    margin-right: 10px;
+    position: relative;
+    top: -2px;
+  }
+}
+footer .inner .reservation_wrap .reservation_wrap_inner a.nolink {
+  pointer-events: none;
+}
+footer .inner .sp_contact_wrap {
+  border-top: 1px solid #fff;
+  border-bottom: 1px solid #fff;
+  margin: 0 6.6666666667vw;
+  padding: 5.3333333333vw 0;
+}
+footer .inner .sp_contact_wrap table {
+  border-collapse: separate;
+  border-spacing: 4vw;
+  margin: 0 auto;
+}
+footer .inner .sp_contact_wrap table th {
+  border: 1px solid #fff;
+  font-size: 2.6666666667vw;
+  width: 26.6666666667vw;
+  text-align: center;
+  vertical-align: middle;
+}
+footer .inner .sp_contact_wrap table td {
+  font-size: 4.8vw;
+  vertical-align: middle;
+}
+@media (max-width: 768px) {
+  footer .inner .sp_sns_wrap ul {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-pack: justify;
+        -ms-flex-pack: justify;
+            justify-content: space-between;
+    margin: 7.3333333333vw 14.6666666667vw 0 14.6666666667vw;
+  }
+  footer .inner .sp_sns_wrap ul li a img {
+    width: auto;
+    height: 10.6666666667vw;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .sp_sns_wrap {
+    display: none;
+  }
+}
+footer .inner .pagetop {
+  color: #184b3d;
+  position: absolute;
+}
+@media (max-width: 768px) {
+  footer .inner .pagetop {
+    width: 19.2vw;
+    height: 8.5333333333vw;
+    right: 5vw;
+    top: -15vw;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .pagetop {
+    width: 76px;
+    height: 39px;
+    right: 0;
+    top: -120px;
+  }
+}

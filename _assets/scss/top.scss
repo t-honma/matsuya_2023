@@ -1,0 +1,452 @@
+@import "mq";
+
+#top{
+	position: relative;
+	z-index: 1;
+	.top_header{
+		display:none;
+		z-index: 1000;
+	}
+	.container{
+		@include pc{
+			min-width: 1000px;
+		}
+
+		#mainvisual{
+			box-sizing: border-box;
+			@include sp{
+				width: 100%;
+				height: 100vh;
+				margin-bottom: get_vw(100);
+			}
+			@include pc{
+				width:100vw;
+				height: auto;
+				max-height: 100vh;
+				padding:25px;
+			}
+			.inner{
+				position: relative;
+				@include sp{
+					width: 100%;
+					height: 100%;
+					padding:get_vw(20);
+				}
+				@include pc{
+					max-height: calc(100vh - 50px);
+					overflow:hidden;
+				}
+				h1{
+					z-index: 10;
+					@include AbsXCenYCen();
+					@include sp{
+						width: get_vw(337);
+						height: get_vw(95);
+					}
+					@include pc{
+						width: 274px;
+						height:174px;
+					}
+				}
+				.photo_wrap{
+					@include sp{
+						box-sizing: border-box;
+						width: 100%;
+						height: 100%;
+					}
+					@include pc{
+						max-width: 100%;
+						max-height: 100%;
+					}
+					img{
+						@include sp{
+							object-fit: cover;
+							width: 100%;
+							height: 100%;
+						}
+						@include pc{
+							object-fit: cover;
+							width: 100%;
+							height:auto;
+						}
+					}
+					.slick-list,
+					.slick-track,
+					.slick-slide,
+					.slider_wrap{
+						@include sp{
+							height:100%;
+						}
+						@include pc{
+							max-height: 100%;
+						}
+					}
+					.slick-slide div{
+						@include sp{
+							height:100%;
+						}
+						@include pc{
+							max-height: 100%;
+						}
+					}
+				}
+			}
+		}
+
+		section{
+			.inner{
+				@include sp{
+					width: auto;
+					padding: 0 get_vw(50);
+				}
+			}
+			h2{
+				@include sp{
+					font-size: get_vw(38);
+					text-align: center;
+					margin-bottom: get_vw(24);
+				}
+				@include pc{
+					text-align: center;
+					font-size: 26px;
+					margin-bottom: 25px;
+				}
+
+			}
+			&.intro{
+				@include sp{
+					margin-bottom: get_vw(150);
+				}
+				@include pc{
+					padding:130px 0;
+				}
+				table{
+					margin:0 auto;
+					td{
+						p{
+							@include sp{
+								font-size: get_vw(28);
+								line-height:2;
+							}
+							@include pc{
+								line-height:2.2;
+							}
+						}
+						&.link{
+							display:table-cell;
+							@include pc{
+								padding-right: 18px;
+							}
+							vertical-align: bottom;
+							a{
+								&.btn{
+									@include pc{
+										font-size: 14px;
+										padding: 36px 15px;
+									}
+								}
+							}
+						}
+						&.disp_pc{
+							@include sp{
+								display:none;
+							}
+						}
+						&.sp_link{
+							@include sp{
+								padding-top: get_vw(50);
+								text-align: right;
+							}
+							a{
+								color: #000;
+								display: block;
+								font-size: get_vw(28);
+								text-decoration:underline;
+								text-underline-offset: 3px;
+								position: relative;
+								&:after{
+									content:"";
+									display:inline-block;
+									background-image:url(../images/common/btn_arrow_black.png);
+									-webkit-background-size: get_vw(14) get_vw(24);
+									background-size: get_vw(14) get_vw(24);
+									width: get_vw(14);
+									height: get_vw(24);
+									margin-left: get_vw(20);
+								}
+							}
+						}
+					}
+				}
+			}
+			&.news{
+				@include sp{
+					margin-bottom: get_vw(150);
+				}
+				@include pc{
+					margin-bottom: 170px;
+				}
+				h2{
+				}
+				ul{
+					border-top: 1px solid #000;
+					@include pc{
+						margin: 0 auto;
+						width: 660px;
+					}
+					li{
+						border-bottom: 1px solid #000;
+						@include pc{
+							padding:15px 50px;
+						}
+						span{
+							display:inline-block;
+							&.date{
+								@include pc{
+									margin-right: 35px;
+								}
+							}
+							a{
+								color: #000;
+								@include sp{
+									display:block;
+									font-size: get_vw(28);
+									padding: get_vw(24) get_vw(20);
+								}
+								@include pc{
+									font-size: 14px;
+								}
+							}
+						}
+						a{
+							color:#000;
+							@include sp{
+								display:block;
+								font-size: get_vw(28);
+								padding: get_vw(24) get_vw(20);
+							}
+							@include pc{
+								font-size: 14px;
+							}
+							span{
+								display:inline-block;
+								@include pc{
+									margin-right: 35px;
+								}
+							}
+						}
+					}
+				}
+			}
+			&.contents_index{
+				.contents_index_inner{
+					@include sp{
+						width: auto;
+						margin: 0 get_vw(50) get_vw(100) get_vw(50);
+					}
+					@include pc{
+						margin: 0 auto 100px auto;
+						width: 1200px;
+						position: relative;
+					}
+					@include pc_max{
+						position: inherit;
+					}
+
+					.text_wrap{
+						@include pc{
+							padding-top: 50px;
+							width: 300px;
+						}
+						&.left{
+							@include pc{
+								margin-left: 70px;
+								float: left;
+							}
+						}
+						&.right{
+							@include pc{
+								margin-right: 70px;
+								float:right;
+							}
+						}
+
+						h2{
+							@include sp{
+								font-size: get_vw(40);
+								text-align: left;
+							}
+							@include pc{
+								margin: 0 auto;
+								font-size: 36px;
+								margin-bottom: 65px;
+							}
+							span{
+								@include sp{
+									font-size: get_vw(22);
+									margin-left: get_vw(15);
+
+								}
+								@include pc{
+									-ms-writing-mode: tb;
+									writing-mode: horizontal-tb;
+									font-size: 14px;
+									margin-top: 30px;
+								}
+							}
+						}
+						p{
+							@include sp{
+								margin-bottom: 1em;
+							}
+							@include pc{
+								font-size: 14px;
+								line-height:2;
+								margin-bottom: 50px;
+							}
+						}
+						img{
+							@include sp{
+								position: relative;
+								width: get_vw(700);
+								margin-bottom: get_vw(20);
+							}
+							&.left{
+								left: -7vw;
+
+							}
+						}
+						.btn{
+							
+						}
+					}
+					
+					figure{
+						@include pc{
+							position: absolute;
+							width: auto;
+							height: 450px;
+							overflow:hidden;
+						}
+						@include pc_max{
+							width: 60%;
+						}
+						&.left{
+							left:0;
+						}
+						&.right{
+							right:0;
+						}
+					}
+					.photo{
+						@include pc{
+							width: 760px;
+							height: 450px;
+						}
+						@include pc_max{
+							object-fit: cover;
+							width: 100%;
+						}
+						
+					}
+				}
+			}
+			&.plan{
+				background-image: url(../images/top/plan_bg.png);
+				background-color: #e2e2e2;
+				@include sp{
+					margin-bottom: get_vw(150);
+				}
+				@include pc{
+					margin-bottom: 100px;
+					padding:60px 0 50px 0;
+				}
+				.bestrate{
+					display: block;
+					margin: 0 auto;
+					@include pc{
+						width: 204px;
+						height: auto;
+					}
+				}
+				h2{
+					text-align: center;
+					@include pc{
+						margin: 15px auto 25px auto;
+					}
+				}
+
+				.btn{
+					background-color: #184b3d;
+					border:1px solid #184b3d;
+					color: #fff;
+					@include pc{
+						font-size: 24px;
+						margin: 0 auto;
+						padding: 40px 0;
+						width: 660px;
+					}
+					&:after{
+						@include pc{
+							border-top:2px solid #fff;
+							border-right:2px solid #fff;
+							width: 20px;
+							height: 20px;
+						}
+					}
+					&:hover{
+						background-color: #fff;
+						color: #184b3d;
+						&:after{
+							border-color:#184b3d;
+						}
+					}
+				}
+				.notice_wrap{
+					@include pc{
+						margin: 15px auto 0 auto;
+						width: 360px;
+					}
+
+					h3{
+						text-align: center;
+						@include pc{
+							font-size: 14px;
+							margin-bottom: 0.5em;
+						}
+					}
+					p{
+						@include pc{
+							font-size: 13px;
+							line-height: 1.5;
+						}
+					}
+
+				}
+			}
+			&.blog{
+				a{
+					display: block;
+					margin:0 auto;
+					@include sp{
+						margin-bottom: get_vw(15);
+					}
+					@include pc{
+						margin-bottom: 15px;
+						width: 660px;
+					}
+				}
+				p{
+					@include sp{
+						line-height: 1.75;
+					}
+					@include pc{
+						text-align: center;
+						font-size: 14px;
+						line-height: 2;
+					}
+				}
+			}
+		}
+	}
+}

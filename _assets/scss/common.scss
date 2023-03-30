@@ -1,0 +1,522 @@
+@import "mq";
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&display=swap');
+
+#loader{
+	background-color: #fff;
+	width: 100%;
+	height:100%;
+	position:fixed;
+	top:0;
+	left:0;
+	z-index: 99999;
+}
+
+html,body{
+	background-color: #fff;
+	font-family: 'Shippori Mincho', serif;
+	@include sp{
+		font-size: get_vw(28);
+		letter-spacing: 0.05em;
+	}
+	@include pc{
+		font-size: 16px;
+		letter-spacing: 0.05em;
+	}
+	.container{
+		width: 100%;
+		overflow-x: hidden;
+		@include pc{
+			min-width: 1000px;
+		}
+
+		.inner{
+			position:relative;
+		}
+
+		p{
+			letter-spacing: 0.05em;
+			line-height:2;
+			@include sp{
+				font-size: get_vw(28);
+			}
+			@include pc{
+				font-size: 14px;
+			}
+			&.small{
+				font-size: 80%;
+			}
+		}
+		a{
+			color:#184b3d;
+		}
+	}
+}
+
+img{
+	width: 100%;
+	height: auto;
+}
+
+.btn{
+	display:block;
+	line-height: 1;
+	text-align: center;
+	position:relative;
+	transition: 0.5s;
+	@include sp{
+		font-size: get_vw(28);
+	}
+	&.border{
+		border:1px solid #000;
+		color: #000;
+		@include sp{
+			padding:get_vw(24) 0;
+		}
+		@include pc{
+			padding:15px 0;
+		}
+	}
+	// &:after{
+	// 	width: 4px;
+	// 	height: 4px;
+	// 	border-top: 1px solid #7a0;
+	// 	border-right: 1px solid #7a0;
+	// 	-webkit-transform: rotate(45deg);
+	// 	transform: rotate(45deg);
+	// }
+
+	&:hover{
+		&.border{
+			background-color: #000;
+			border:1px solid #fff;
+			color: #fff;
+		}
+		&:after{
+			border-top: 1px solid #fff;
+			border-right: 1px solid #fff;
+		}
+	}
+}
+
+.arrow{
+	position: relative;
+	color: #000;
+	vertical-align: middle;
+	text-decoration: none;
+	font-size: 15px;
+}
+.arrow::after{
+	position: absolute;
+	margin: auto;
+	content: "";
+	vertical-align: middle;
+	border-top: 1px solid #000;
+	border-right: 1px solid #000;
+	-webkit-transform: rotate(45deg);
+	transform: rotate(45deg);
+	@include sp{
+		width: 2vw;
+		height: 2vw;
+		top: 0;
+		bottom: 0;
+		right: get_vw(20);
+	}
+	@include pc{
+		width: 8px;
+		height: 8px;
+		top: 0;
+		bottom: 0;
+		right: 30px;
+	}
+}
+
+.tate{
+	@include pc{
+		-ms-writing-mode: tb-rl;
+		writing-mode: vertical-rl;
+	}
+}
+
+.red{
+	color:#ff0000;
+}
+.small{
+	font-size: 80%;
+}
+
+header{
+	background-color: #fff;
+	position: fixed;
+	width:100%;
+	top:0;
+	z-index: 500;
+	.inner{
+		position:relative;
+		@include sp{
+			margin: 0 auto;
+			height:get_vw(120);
+		}
+		@include pc{
+			width:1000px;
+			height:100px;
+			margin:0 auto;
+		}
+		.logo{
+			display:block;
+			position: absolute;
+			@include sp{
+				width:get_vw(204);
+				top:4vw;
+				left:get_vw(40);
+			}
+			@include pc{
+				width:161px;
+				height:45px;
+				top:29px;
+				left:0;
+			}
+		}
+		.sp_menu{
+			@include sp{
+				position: absolute;
+				width:get_vw(64);
+				height: get_vw(60);
+				right:get_vw(40);
+				top:4vw;
+				text-indent: -9999px;
+				background-image: url(/_assets/images/common/header_btn_menu_d.png);
+				background-size: cover;
+			}
+		}
+		nav{
+			@include sp{
+				width: 100%;
+				height:calc(100vh - get_vw(120));
+				background-color: #fff;
+				position: fixed;
+				top:get_vw(120);
+				transition:0.5s;
+				opacity:0;
+				pointer-events: none;
+			}
+			@include pc{
+				position:absolute;
+				top:48px;
+				left:360px;
+			}
+			&.open{
+				opacity:1;
+				pointer-events: auto;
+			}
+			.gnavi{
+				@include sp{
+					padding-top: 5vw;
+				}
+				li{
+					@include sp{
+						text-align: center;
+					}
+					@include pc{
+						display:inline-block;
+						margin-right: 39px;
+					}
+					a{
+						color: #000;
+						display:block;
+						line-height:1;
+						@include sp{
+							font-size:get_vw(30);
+							padding: 5vw 0;
+						}
+						@include pc{
+							font-size:14px;
+						}
+						&:hover{
+							@include pc{
+								opacity:0.7;
+							}
+						}
+					}
+				}
+			}
+		}
+		.reservation{
+			border:1px solid #000;
+			color: #000;
+			display:block;
+			line-height:1;
+			text-align: center;
+			position:relative;
+			@include sp{
+				font-size: 3vw;
+				width: 24vw;
+				padding: 2.2vw 0;
+				position: absolute;
+				right: 19vw;
+				top: 4.0vw;
+			}
+			@include pc{
+				transition: 0.4s;
+				font-size: 14px;
+				padding:5px 0 7px 0;
+				width:90px;
+				position:absolute;
+				right:0;
+				top:43px;
+			}
+			&:after{
+				position: absolute;
+				top: 0;
+				bottom: 0;
+				margin: auto;
+				content: "";
+				vertical-align: middle;
+				border-top: 1px solid #000;
+				border-right: 1px solid #000;
+				-webkit-transform: rotate(45deg);
+				transform: rotate(45deg);
+				transition: 0.4s;
+				@include sp{
+					right: 2vw;
+					width: 2vw;
+					height: 2vw;
+				}
+				@include pc{
+					right: 8px;
+					width: 6px;
+					height: 6px;
+				}
+			}
+			&:hover{
+				background-color: $greenColor;
+				border:1px solid $greenColor;
+				color: #fff;
+				&:after{
+					border-top: 1px solid #fff;
+					border-right: 1px solid #fff;
+				}
+			}
+
+		}
+	}
+}
+
+footer{
+	background-color: $greenColor;
+	@include sp{
+		margin-top: 30vw;
+	}
+	@include pc{
+		margin-top: 150px;
+		padding: 60px 0 80px 0;
+	}
+	.inner{
+		color: #fff;
+		position: relative;
+		@include sp{
+			padding: get_vw(60) 0 get_vw(100) 0;
+		}
+		@include pc{
+			width: 1000px;
+			margin: 0 auto;
+		}
+		a{
+			color:#fff;
+		}
+		.logo_wrap{
+			@include pc{
+				float: left;
+			}
+			.logo{
+				display: block;
+				@include sp{
+					margin:0 auto get_vw(15) auto;
+					width: get_vw(240);
+					height: get_vw(67);
+				}
+				@include pc{
+					margin-bottom: 20px;
+				}
+				img{
+					@include sp{
+						width:100%;
+						height: auto;
+					}
+					@include pc{
+						width: 160px;
+						height: auto;
+					}
+				}
+			}
+			.address{
+				@include sp{
+					text-align: center;
+					margin-bottom: get_vw(70);
+				}
+				@include pc{
+					font-size: 14px;
+					line-height: 1.8;
+				}
+				span{
+					@include sp{
+						display:inline-block;
+					}
+				}
+			}
+
+		}
+		ul.pagelink{
+			@include pc{
+				font-size: 14px;
+				position: absolute;
+				top: 0;
+				left: 280px;
+			}
+
+			li{
+				@include pc{
+					margin-bottom: 1.5em;
+				}
+				a{
+					color:#fff;
+					&:before{
+						content: "-";
+						display: inline-block;
+						margin-right: 0.5em;
+					}
+					&:hover{
+						@include pc{
+							opacity:0.7;
+						}
+					}
+				}
+			}
+		}
+
+		.reservation_wrap{
+			@include pc{
+				float: right;
+				width: 320px;
+				top:0;
+				right: 0;
+			}
+			.title{
+				border-bottom: 1px solid #fff;
+				@include pc{
+					font-size: 14px;
+					margin-bottom: 10px;
+					padding: 0 0 5px 5px;
+				}
+			}
+			.reservation_wrap_inner{
+				@include pc{
+					margin-bottom: 30px;
+				}
+				a{
+					color: #fff;
+					display: block;
+					@include pc{
+						font-size: 22px;
+						margin-bottom: 10px;
+					}
+					span{
+						display: inline-block;
+						@include pc{
+							font-size: 11px;
+							width: 60px;
+						}
+					}
+					&:hover{
+						@include pc{
+							opacity:0.7;
+						}
+					}
+					&.reservation{
+						background-color: #13926b;
+						position: relative;
+						@include pc{
+							font-size: 18px;
+							margin-bottom: 0;
+							padding: 15px 30px;
+						}
+						span{
+							width: inherit;
+							@include pc{
+								margin-right: 10px;
+								position: relative;
+								top: -2px;
+							}
+						}
+					}
+					&.nolink{
+						pointer-events: none;
+					}
+				}
+			}
+		}
+
+		.sp_contact_wrap{
+			border-top: 1px solid #fff;
+			border-bottom: 1px solid #fff;
+			margin:0 get_vw(50);
+			padding: get_vw(40) 0;
+			table{
+				border-collapse: separate;
+				border-spacing: get_vw(30);
+				margin:0 auto;
+				th{
+					border: 1px solid #fff;
+					font-size: get_vw(20);
+					width: get_vw(200);
+					text-align: center;
+					vertical-align: middle;
+				}
+				td{
+					font-size: get_vw(36);
+					vertical-align: middle;
+				}
+			}
+		}
+
+		.sp_sns_wrap{
+			@include sp{
+				ul{
+					display:flex;
+					justify-content: space-between;
+					margin: get_vw(55) get_vw(110) 0 get_vw(110);
+					li{
+						a{
+							img{
+								width:auto;
+								height: get_vw(80);
+
+							}
+						}
+					}
+
+				}
+			}
+			@include pc{
+				display: none;
+			}
+
+		}
+
+		.pagetop{
+			color: $greenColor;
+			position:absolute;
+			@include sp{
+				width: get_vw(144);
+				height: get_vw(64);
+				right: 5vw;
+				top: -15vw;
+			}
+			@include pc{
+				width: 76px;
+				height:  39px;
+				right: 0;
+				top: -120px;
+			}
+		}
+	}
+}
