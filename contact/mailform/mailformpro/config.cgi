@@ -13,7 +13,7 @@ push @mailto,'info@matsuya.org';
 
 ## 管理者宛メールのCC・BCCの宛先
 #$config{'admin_cc'} = 'support@synck.com';
-$config{'admin_bcc'} = 'honmat@mame-production.com';
+#$config{'admin_bcc'} = 'honmat@mame-production.com';
 
 ## 自動返信メールのCC・BCCの宛先
 #$config{'responder_cc'} = 'support@synck.com';

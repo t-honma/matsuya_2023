@@ -326,6 +326,14 @@ body.sub .container section .slick-prev:focus {
     right: -200px;
   }
 }
+@media (max-width: 768px) {
+  #rooms .container #contents section.room_wrap .room_mark.tsukihi {
+    width: 28vw;
+    height: auto;
+    top: -5vw;
+    left: -3vw;
+  }
+}
 @media (min-width: 769px) {
   #rooms .container #contents section.room_wrap .room_mark.tsukihi {
     width: 220px;

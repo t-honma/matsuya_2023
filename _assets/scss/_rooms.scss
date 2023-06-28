@@ -118,6 +118,12 @@
 							}
 						}
 						&.tsukihi{
+							@include sp{
+								width: 28vw;
+								height: auto;
+								top: -5vw;
+								left: -3vw;
+							}
 							@include pc{
 								width: 220px;
 								height: 174px;
