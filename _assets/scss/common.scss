@@ -425,6 +425,14 @@ footer{
 							font-size: 11px;
 							width: 60px;
 						}
+						&.tel_notice{
+							display: block;
+							@include pc{
+								width: auto;
+								font-size: 13px;
+								margin: 0 0 0 50px;
+							}
+						}
 					}
 					&:hover{
 						@include pc{
@@ -474,6 +482,10 @@ footer{
 				td{
 					font-size: get_vw(36);
 					vertical-align: middle;
+					.tel_notice{
+						display: block;
+						font-size: get_vw(24);
+					}
 				}
 			}
 		}
@@ -500,6 +512,20 @@ footer{
 				display: none;
 			}
 
+		}
+
+		.recruit{
+			@include sp{
+				border:1px solid #fff;
+				display: block;
+				margin:8vw get_vw(50) 0 get_vw(50);
+				padding:2.5vw 0;
+				text-align: center;
+
+			}
+			@include pc{
+				display: none;
+			}
 		}
 
 		.pagetop{

@@ -507,6 +507,16 @@ footer .inner .reservation_wrap .reservation_wrap_inner a span {
     width: 60px;
   }
 }
+footer .inner .reservation_wrap .reservation_wrap_inner a span.tel_notice {
+  display: block;
+}
+@media (min-width: 769px) {
+  footer .inner .reservation_wrap .reservation_wrap_inner a span.tel_notice {
+    width: auto;
+    font-size: 13px;
+    margin: 0 0 0 50px;
+  }
+}
 @media (min-width: 769px) {
   footer .inner .reservation_wrap .reservation_wrap_inner a:hover {
     opacity: 0.7;
@@ -558,6 +568,10 @@ footer .inner .sp_contact_wrap table td {
   font-size: 4.8vw;
   vertical-align: middle;
 }
+footer .inner .sp_contact_wrap table td .tel_notice {
+  display: block;
+  font-size: 3.2vw;
+}
 @media (max-width: 768px) {
   footer .inner .sp_sns_wrap ul {
     display: -webkit-box;
@@ -575,6 +589,20 @@ footer .inner .sp_contact_wrap table td {
 }
 @media (min-width: 769px) {
   footer .inner .sp_sns_wrap {
+    display: none;
+  }
+}
+@media (max-width: 768px) {
+  footer .inner .recruit {
+    border: 1px solid #fff;
+    display: block;
+    margin: 8vw 6.6666666667vw 0 6.6666666667vw;
+    padding: 2.5vw 0;
+    text-align: center;
+  }
+}
+@media (min-width: 769px) {
+  footer .inner .recruit {
     display: none;
   }
 }

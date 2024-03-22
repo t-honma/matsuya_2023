@@ -121,17 +121,17 @@
 }
 @media (max-width: 768px) {
   #top .container #mainvisual .inner .photo_wrap .slick-list,
-#top .container #mainvisual .inner .photo_wrap .slick-track,
-#top .container #mainvisual .inner .photo_wrap .slick-slide,
-#top .container #mainvisual .inner .photo_wrap .slider_wrap {
+  #top .container #mainvisual .inner .photo_wrap .slick-track,
+  #top .container #mainvisual .inner .photo_wrap .slick-slide,
+  #top .container #mainvisual .inner .photo_wrap .slider_wrap {
     height: 100%;
   }
 }
 @media (min-width: 769px) {
   #top .container #mainvisual .inner .photo_wrap .slick-list,
-#top .container #mainvisual .inner .photo_wrap .slick-track,
-#top .container #mainvisual .inner .photo_wrap .slick-slide,
-#top .container #mainvisual .inner .photo_wrap .slider_wrap {
+  #top .container #mainvisual .inner .photo_wrap .slick-track,
+  #top .container #mainvisual .inner .photo_wrap .slick-slide,
+  #top .container #mainvisual .inner .photo_wrap .slider_wrap {
     max-height: 100%;
   }
 }
@@ -505,6 +505,26 @@
 }
 #top .container section.plan .btn:hover:after {
   border-color: #184b3d;
+}
+#top .container section.plan .btn_cancel {
+  background-color: #fff;
+  color: #184b3d;
+}
+@media (max-width: 768px) {
+  #top .container section.plan .btn_cancel {
+    padding: 3vw 0;
+    margin: 5vw 0;
+  }
+}
+@media (min-width: 769px) {
+  #top .container section.plan .btn_cancel {
+    font-size: 18px;
+    padding: 20px 0;
+    margin: 30px auto 30px auto;
+  }
+}
+#top .container section.plan .btn_cancel:hover {
+  opacity: 0.7;
 }
 @media (max-width: 768px) {
   #top .container section.plan .notice_wrap {

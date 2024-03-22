@@ -418,6 +418,22 @@
 						}
 					}
 				}
+				.btn_cancel{
+					background-color: #fff;
+					color: #184b3d;
+					@include sp{
+						padding: 3vw 0;
+						margin: 5vw 0;
+					}
+					@include pc{
+						font-size: 18px;
+						padding: 20px 0;
+						margin: 30px auto 30px auto;
+					}
+					&:hover{
+						opacity: 0.7;
+					}
+				}
 				.notice_wrap{
 					@include sp{
 						margin:5vw 0 0 0;

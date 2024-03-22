@@ -242,6 +242,8 @@ function openwin(url) {//詳細ページ用ポップアップ。ウインドウ�
 		<div class="inner">
 			<a href="https://www.jhpds.net/shoufuurou/uw/uwp3100/uww3101.do?yadNo=342575" class="btn border arrow" target="_blank">予約サイトを見る</a>
 
+			<a href="https://www.jhpds.net/shoufuurou/hi/hip9000/hiw9001Init.do?yadNo=342575" class="btn btn_cancel" target="_blank">予約照会・キャンセルはこちら</a>
+
 			<div class="notice_wrap">
 				<h3>【お断わり】</h3>
 				<p>・当館は喫煙所以外、館内禁煙です。<br>・当館はコンパニオン等の手配は行っておりません。</p>

@@ -13,11 +13,12 @@ var _html =
 			'<li><a href="/cuisine/">料 理</a></li>' +
 			'<li><a href="/facilities/">館内施設</a></li>' +
 			'<li><a href="/access/">アクセス</a></li>' +
+			'<li><a href="https://shofuroumatsuya.jbplt.jp/" target="_blank">採用情報</a></li>' +
 		'</ul>' +
 		'<div class="reservation_wrap disp_pc">' +
 			'<p class="title">お問い合わせ</p>' +
 			'<div class="reservation_wrap_inner">' +
-				'<a href="" class="nolink"><span>TEL.</span>0287-32-2003</a>' +
+				'<a href="" class="nolink"><span>TEL.</span>0287-32-2003<span class="tel_notice">（電話受付　午前8:30～午後8:30）</span></a>' +
 				'<a href="/contact/"><span>MAIL</span>お問い合せフォーム</a>' +
 			'</div>' +
 			'<p class="title">ご予約</p>' +
@@ -29,7 +30,7 @@ var _html =
 			'<table>' +
 				'<tr>' +
 					'<th>TEL.</th>' +
-					'<td><a href="tel:0287322003">0287-32-2003</a></td>' +
+					'<td><a href="tel:0287322003">0287-32-2003</a><span class="tel_notice">（午前8:30～午後8:30）</span></td>' +
 				'</tr>' +
 				'<tr>' +
 					'<th>MAIL</th>' +
@@ -53,6 +54,8 @@ var _html =
 					'<a href="https://www.instagram.com/shofurou_matsuya/" target="_blank"><img src="/_assets/images/common/btn_insta.png" width="78" height="80"></a>' +
 				'</li>' +
 			'</ul>' +
+
+			'<a href="https://shofuroumatsuya.jbplt.jp/" target="_blank" class="recruit">採用情報はこちら</a>' +
 		'</div>' +
 	'</div>' +
 '</footer>' ;
