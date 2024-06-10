@@ -10,6 +10,60 @@
 		}
 		#contents{
 			section{
+				.inner{
+					p{
+						.small{
+							font-size: 90%;
+							line-height: 1.8;
+							display: inherit;
+						}
+					}
+				}
+				&.rooftop{
+					background: rgb(249,249,249);
+					background: -webkit-linear-gradient(230deg, rgba(249,249,249,1) 0%, rgba(235,235,235,1) 100%);
+					background: -o-linear-gradient(230deg, rgba(249,249,249,1) 0%, rgba(235,235,235,1) 100%);
+					background: linear-gradient(320deg, rgba(249,249,249,1) 0%, rgba(235,235,235,1) 100%);
+					@include pc{
+						margin-bottom: 60px;
+					}
+					.inner{
+						@include sp{
+							padding: get_vw(50) 0 get_vw(60) 0;
+						}
+						@include pc{
+							padding: 50px 0;
+						}
+						h2{
+							text-align: center;
+							@include sp{
+								margin-bottom: get_vw(40);
+							}
+							@include pc{
+								margin-bottom: 30px;
+							}
+						}
+						.slider{
+							@include sp{
+								margin-bottom: get_vw(40);
+							}
+							@include pc{
+								margin: 0 auto 30px auto;
+								width: 1000px;
+								height:580px;
+							}
+						}
+						p{
+							@include sp{
+								margin:0 get_vw(50);
+							}
+							@include pc{
+								margin:0 auto;
+								width: 660px;
+							}
+						}
+					}
+				}
 				&.lounge{
 					background: rgb(4,31,23);
 					background: linear-gradient(180deg, rgba(4,31,23,1) 0%, rgba(57,85,77,1) 100%);
@@ -270,11 +324,9 @@
 						}
 						table{
 							border-top: 1px solid #000;
+							width: 100%;
 							@include sp{
 								font-size: 3.2vw;
-							}
-							@include pc{
-								width: 100%;
 							}
 							th{
 								padding:1em;
