@@ -3098,6 +3098,14 @@ body.sub .container section .slick-prev:focus {
   }
 }
 
+@media (max-width: 768px) {
+  .mfp-image-holder .mfp-close {
+    width: 8vw !important;
+    height: 8vw;
+    background-size: cover;
+  }
+}
+
 @media (min-width: 769px) {
   #access .container #mainvisual {
     margin-bottom: 80px;

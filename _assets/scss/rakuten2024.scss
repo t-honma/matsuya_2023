@@ -1,0 +1,566 @@
+@import "mq";
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho:wght@400;500;600&display=swap');
+
+#rakuten{
+    background-color: #fff;
+    font-family: 'Shippori Mincho', serif;
+    font-size: 16px;
+    letter-spacing: 0.05em;
+    &.container{
+        width: 100%;
+        margin:0 auto;
+        .inner{
+            position: relative;
+            width: 950px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .btn{
+            &.green{
+                background-color: #174b3d;
+                border:1px solid #174b3d;
+                color:#fff;
+                &.arrow{
+                    &:after{
+                        border-top: 1px solid #fff;
+                        border-right: 1px solid #fff;
+                    }
+                }
+            }
+            &:hover{
+                background-color: #fff;
+                color:#174b3d;
+                &.arrow{
+                    &:after{
+                        border-top: 1px solid #174b3d;
+                        border-right: 1px solid #174b3d;
+                    }
+                }
+            }
+        }
+    }
+    &.top{
+        #mainvisual{
+            box-sizing: border-box;
+            width:100vw;
+            height: auto;
+            max-height: 100vh;
+            .inner{
+                position: relative;
+                max-height: calc(100vh - 50px);
+                overflow:hidden;
+                width: 1128px;
+                h1{
+                    z-index: 10;
+                    @include AbsXCenYCen();
+                    width: 274px;
+                    height:174px;
+                }
+                .photo_wrap{
+                    max-width: 100%;
+                    max-height: 100%;
+                    img{
+                        object-fit: cover;
+                        width: 100%;
+                        height:auto;
+                    }
+                    .slick-list,
+                    .slick-track,
+                    .slick-slide,
+                    .slider_wrap{
+                        max-height: 100%;
+                    }
+                    .slick-slide div{
+                        max-height: 100%;
+                    }
+                }
+            }
+            p{
+                font-size: 16px;
+                line-height: 2.25;
+                margin: 40px 0;
+                text-align: center;
+            }
+        }
+
+        #topic{
+            background-color: #f5f5f5;
+            .inner{
+                padding: 60px 0 50px;
+                p{
+                    font-size: 14px;
+                    line-height:2;
+                    padding: 30px 0;
+                    text-align: center;
+                }
+                a{
+                    margin:0 auto;
+                    width: 450px;
+                }
+            }
+        }
+
+        section{
+            &.menu{
+                margin:100px 0;
+                .inner{
+                    .menu_wrap{
+                        position:relative;
+                        height:380px;
+                        margin-top: 100px;
+                        .photo{
+                            float:left;
+                            width: 580px;
+                            &.right{
+                                float:right;
+                            }
+                        }
+                        .text_wrap{
+                            float:right;
+                            width: 320px;
+                            position:absolute;
+                            bottom:0;
+                            right: 0;
+                            &.left{
+                                right: auto;
+                                left:0;
+                            }
+                            h2{
+                                font-size: 30px;
+                                line-height:1;
+                                margin-bottom: 1em;
+                                span{
+                                    font-size: 16px;
+                                    margin-left: 1em;
+                                }
+                            }
+                            p{
+                                font-size: 14px;
+                                line-height:2;
+                            }
+                            .btn{
+                                margin-top: 25px;
+                            }
+                        }
+                    }
+                }
+            }
+            &.plan{
+                background-image: url(https://www.matsuya.org/_assets/rakuten2024/images/top/plan_bg.png);
+                .inner{
+                    padding: 50px 0;
+                    h2{
+                        font-size: 30px;
+                        font-weight: 500;
+                        text-align: center;
+                        margin-bottom: 50px;
+                    }
+                    .plan_wrap{
+                        margin-bottom: 30px;
+                        min-height: 150px;
+                        a{
+                            display: block;
+                            position: relative;
+                            transition: 0.4s;
+                            &:hover{
+                                opacity:0.6;
+                            }
+                            figure{
+                                position: absolute;
+                                top:0;
+                                left:0;
+                                display: flex;
+                                overflow: hidden;
+                                width: 200px;
+                                height: 150px;
+                                margin:0;
+                                img{
+                                    object-fit: cover;
+                                    object-position:center;
+                                    width: 100%;
+                                    height: auto;
+                                }
+                            }
+                            h3{
+                                line-height: 1.3;
+                                font-weight: 500;
+                                margin: 0 0 0.5em 220px;
+                                padding-top: 0.5em;
+                            }
+                            p{
+                                color:#000;
+                                margin-left: 220px;
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    &.sub{
+        #sub-mainvisual{
+            .inner{
+                width: 1128px;
+                .title{
+                    background-image: url(https://www.matsuya.org/_assets/images/common/sub_h1_bg.png);
+                    background-repeat: no-repeat;
+                    background-position: center top;
+                    position: absolute;
+                    width: 120px;
+                    height: 378px;
+                    left: 90px;
+                    top: 156px;
+                    padding-top: 60px;
+                    h2{
+                        color: #fff;
+                        font-size: 36px;
+                        margin-left: auto;
+                        margin-right: auto;
+                        -ms-writing-mode: tb-rl;
+                        -webkit-writing-mode: vertical-rl;
+                        writing-mode: vertical-rl;
+                    }
+                }
+                p{
+                    font-size: 16px;
+                    line-height:2.25;
+                    padding: 20px 0 0 290px;
+                }
+            }
+        }
+        section{}
+    }
+    &.rooms{
+        #sub-mainvisual{
+            margin-bottom: 100px;
+        }
+        .room_container{
+            .inner{
+                h3{
+                    font-size: 30px;
+                    margin-bottom: 25px;
+                    line-height:1.5;
+                    text-align: center;
+                    span{
+                        display: block;
+                        font-size: 18px;
+                    }
+                }
+                .lead{
+                    font-size: 16px;
+                    line-height:1.85;
+                    text-align: center;
+                }
+                .room_wrap{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content: space-between;
+                    margin:40px auto 50px auto;
+                    .room_box{
+                        margin-bottom: 50px;
+                        width: 450px;
+                        .photo{}
+                        h4{
+                            font-size: 24px;
+                            font-weight: bold;
+                            padding: 15px;
+                        }
+                        table{
+                            border-collapse: collapse;
+                            font-size: 14px;
+                            th{
+                                padding: 5px 0 5px 15px;
+                                text-align: left;
+                                width: 75px;
+                            }
+                            td{
+                                padding: 5px;
+                            }
+                        }
+                    }
+                    &.standard{
+                        justify-content:center;
+                        margin-bottom: 0;
+                    }
+                }
+            }
+        }
+    }
+    &.cuisine{
+        #sub-mainvisual{
+            margin-bottom: 100px;
+            .inner{
+            }
+        }
+        section{
+            margin-bottom: 100px;
+            .inner{
+                h3{
+                    font-size: 30px;
+                    font-weight: 500;
+                    line-height:1.5;
+                    margin-bottom: 0.5em;
+                    text-align: center;
+                }
+                p.lead{
+                    font-size: 16px;
+                    line-height:1.85;
+                    text-align: center;
+                }
+                img.large{
+                    display: block;
+                    margin:30px 0 0 0;
+                }
+                ul{
+                    margin:30px 90px 0 90px;
+                    li{
+                        font-size: 14px;
+                        line-height:1.5;
+                        margin-bottom: 7px;
+                        position: relative;
+                        &:before{
+                            content:"※";
+                            position: absolute;
+                            left: -1.3em;
+                        }
+                    }
+                }
+                .photo_list{
+                    display: flex;
+                    flex-wrap: wrap;
+                    justify-content:space-between;
+                    img{
+                        margin-top: 45px;
+                        width: 450px;
+                        height: auto;
+                    }
+                }
+            }
+            &.cuisine_003{
+                margin-bottom: 0;
+            }
+        }
+    }
+    &.facilities{
+        #sub-mainvisual{
+            margin-bottom: 100px;
+            .inner{
+            }
+        }
+        section{
+            &.topic{
+                margin-bottom: 80px;
+                h3{
+                    font-size: 30px;
+                    font-weight: 500;
+                    line-height:1.5;
+                    margin-bottom: 0.5em;
+                    text-align: center;
+                }
+                p{
+                    text-align: center;
+                    &.lead{
+                        font-size: 16px;
+                        line-height:1.85;
+                        margin-bottom: 1.5em;
+                    }
+                    &.small{
+                        font-size: 14px;
+                        line-height:1.5;
+                        margin-top: 0.5em;
+                    }
+                }
+            }
+            &.facilities_container{
+                .inner{
+                    .facilities_detail_wrap{
+                        margin: 0 auto 60px auto;
+                        width: 950px;
+                        min-height: 380px;
+                        figure{
+                            width: 580px;
+                            height: 380px;
+                            overflow:hidden;
+                        }
+                        .text_wrap{
+                            padding: 20px 0 ;
+                            width: 330px;
+                            h3{
+                                font-size: 24px;
+                                line-height:1;
+                                margin-bottom: 1em;
+                                &.line-2{
+                                    line-height: 1.5;
+                                }
+                            }
+                            p{
+                                font-size: 14px;
+                                line-height: 1.8;
+                            }
+                            .btn{
+                                margin-top: 20px;
+                                width:100%;
+                            }
+                        }
+                        &:nth-child(odd){
+                            figure{
+                                float:right;
+                            }
+                            .text_wrap{
+                            }
+                        }
+                        &:nth-child(even){
+                            figure{
+                                float: left;
+                            }
+                            .text_wrap{
+                                float: right;
+                            }
+
+                        }
+                    }
+                }
+            }
+            &.others{
+                margin-bottom: 100px;
+                h3{
+                    font-size: 20px;
+                    margin-bottom: 1.5em;
+                    text-align: center;
+                }
+                .inner{
+                    width: 660px;
+                    table{
+                        border-top: 1px solid #000;
+                        width: 100%;
+
+                        th{
+                            padding:1em;
+                            text-align: left;
+                            border-bottom:1px solid #000;
+                        }
+                        td{
+                            padding:1em;
+                            text-align: right;
+                            border-bottom:1px solid #000;
+                        }
+                    }
+                }
+            }
+            &.facility_list{
+                h3{
+                    font-size: 20px;
+                    margin-bottom: 1.5em;
+                    text-align: center;
+                }
+
+                .map{
+                    display:block;
+                    height: auto;
+                    margin: 0 auto 50px auto;
+                    width: 950px;
+                    height: auto;
+                }
+                .inner{
+                    width: 660px;
+                    dl{
+                        border-bottom: 1px solid #000;
+                        margin:0 auto;
+                        width: 100%;
+                        dt{
+                            line-height:1.5;
+                            border-top: 1px solid #000;
+                            float:left;
+                            width: 200px;
+                            text-align: center;
+                            padding:1em 0;
+                        }
+                        dd{
+                            line-height:1.5;
+                            border-top: 1px solid #000;
+                            margin-left: 200px;
+                            padding:1em;
+                        }
+                    }
+                }
+            }
+        }
+    }
+    &.spa{
+        #sub-mainvisual{
+            margin-bottom: 100px;
+        }
+        section{
+            &.spa_container{
+                margin-bottom: 120px;
+                h3{
+                    text-align: center;
+                    line-height: 1.5;
+                    font-size: 36px;
+                        margin-bottom: 20px;
+                    span{
+                        display:block;
+                        font-size: 16px;
+                    }
+                }
+                ul{
+                    li{
+                        text-align: center;
+                        margin-bottom: 30px;
+                        img{
+                            display: block;
+                            margin-bottom: 15px;
+                        }
+                        p{
+                            line-height:1;
+                            font-size: 16px;
+                        }
+                        &:nth-last-child(-n+2){
+                            display: inline-block;
+                            width:450px;
+                            margin-bottom: 0;
+                        }
+                        &:last-child{
+                            margin-left: 49px;
+                        }
+                    }
+                }
+            }
+            &.spec{
+                .inner{
+                    border-top: 1px solid #000;
+                    border-bottom: 1px solid #000;
+                    margin: 0 auto;
+                    padding:25px 40px;
+                    width: 660px;
+                    dl{
+                        font-size: 14px;
+                        dt{
+                            line-height: 1.8;
+                            float: left;
+                            width: 110px;
+                            padding:5px 0;
+                        }
+                        dd{
+                            line-height: 1.8;
+                            word-break: keep-all;
+                            margin:0 0 0 110px;
+                            padding:5px 0;
+                            table{
+                                font-size: 14px;
+                                th{
+                                    white-space: nowrap;
+                                    vertical-align: top;
+                                }
+                                td{
+                                    word-break: keep-all;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}

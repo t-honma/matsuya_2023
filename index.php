@@ -10,7 +10,7 @@ $img_updir = './php/php_news/upload';//画像保存パス（必要に応じて�
 /* ▽オプション設定▽ */
 
 //表示件数
-$config['dspNum'] = 5;
+$config['dspNum'] = 3;
 
 //本文の抜粋を表示するかどうか（0=しない、1=する）
 $commentDsp = 0;
@@ -125,13 +125,19 @@ function openwin(url) {//詳細ページ用ポップアップ。ウインドウ�
 					<img src="/_assets/images/top/mv_photo_001.jpg" alt="">
 				</div>
 				<div>
+					<img src="/_assets/images/top/mv_photo_007.jpg" alt="">
+				</div>
+				<div>
 					<img src="/_assets/images/top/mv_photo_002.jpg" alt="">
 				</div>
 				<div>
 					<img src="/_assets/images/top/mv_photo_003.jpg" alt="">
 				</div>
 				<div>
-					<img src="/_assets/images/top/mv_photo_004.jpg" alt="">
+					<img src="/_assets/images/top/mv_photo_008.jpg" alt="">
+				</div>
+				<div>
+					<img src="/_assets/images/top/mv_photo_009.jpg" alt="">
 				</div>
 				<div>
 					<img src="/_assets/images/top/mv_photo_005.jpg" alt="">
@@ -188,6 +194,16 @@ function openwin(url) {//詳細ページ用ポップアップ。ウインドウ�
 			<!-- <?php echo $copyright;}//著作権表記削除不可?> -->
 
 			<!--▲▲トップページ埋め込み時　コピーここまで▲▲-->
+
+			<div class="banner_area">
+				<a href="https://www.totonou-nasushiobara.com/" target="_blank">
+					<picture>
+						<source media="(max-width: 767px)" srcset="_assets/images/top/banner/bnr_totonou-nasushiobara_sp.png 767w"/>
+						<source media="(min-width: 768px)" srcset="_assets/images/top/banner/bnr_totonou-nasushiobara_pc.png 768w"/>
+						<img src="_assets/images/top/banner/bnr_totonou-nasushiobara_pc.png" height="243" width="350" alt="ととのう巡り旅 vol.3" class="totonou">
+					</picture>
+				</a>
+			</div>
 
 			
 		</div>

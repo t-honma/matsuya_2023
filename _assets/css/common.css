@@ -112,6 +112,9 @@ img {
     padding: 15px 0;
   }
 }
+.btn:hover {
+  font-size: 14px;
+}
 .btn:hover.border {
   background-color: #000;
   border: 1px solid #fff;

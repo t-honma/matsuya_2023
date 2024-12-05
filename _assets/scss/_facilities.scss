@@ -416,3 +416,11 @@
 		}
 	}
 }
+
+.mfp-image-holder .mfp-close{
+	@include sp{
+		width: 8vw !important;
+		height: 8vw;
+		background-size: cover;
+	}
+}

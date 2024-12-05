@@ -10,6 +10,7 @@ $config{'sendmail'} = '/usr/sbin/sendmail';
 
 ## フォームの宛先
 push @mailto,'info@matsuya.org';
+push @mailto,'frontdesk@shofurou.com';
 
 ## 管理者宛メールのCC・BCCの宛先
 #$config{'admin_cc'} = 'support@synck.com';
