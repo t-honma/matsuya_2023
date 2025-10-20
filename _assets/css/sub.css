@@ -1337,16 +1337,8 @@ body.sub .container section .slick-prev:focus {
 #rooms.detail .container #contents section.price .inner table.price_box:nth-child(2) {
   display: inline-table;
 }
-@media (max-width: 768px) {
-  #rooms.detail .container #contents section.price .inner .btn.season {
-    margin: 4vw 0;
-  }
-}
-@media (min-width: 769px) {
-  #rooms.detail .container #contents section.price .inner .btn.season {
-    margin: 15px auto 30px auto;
-    width: 350px;
-  }
+#rooms.detail .container #contents section.price .inner .btn.season {
+  display: none;
 }
 @media (max-width: 768px) {
   #rooms.detail .container #contents section.link_reservation {
